@@ -38,7 +38,7 @@ export function sanitize(s) {
 // and thus may or may not be accurate.
 export function extract_ip_chain(request) {
     const chain = [];
-    for (let entry of request.headers['x-forwarded-for'].split(',')) {
+    for (let entry of (request.headers['x-forwarded-for'] || '127.0.0.1').split(',')) {
         chain.push(sanitize(entry.trim()));
     }
     chain.push(request.socket.remoteAddress);

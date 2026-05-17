@@ -4,7 +4,7 @@ import assert from 'assert';
 import { isIPv4 } from 'net';
 import { format } from 'util'; // node.js built-in
 
-import { DIRECT_PROXY } from './settings.js';
+import { PROXY_MAP } from './routes.js';
 import { ConnectProxy } from './ConnectProxy.js';
 import { UDPProxy } from './UDPProxy.js';
 import { extract_ip_chain, sanitize } from './util.js';
@@ -128,8 +128,6 @@ export class Client {
     }
 
 }
-
-const PROXY_MAP = new Map(DIRECT_PROXY.map(([vip,ip,port]) => [vip, [ip, port]]));
 
 function route(client, isUDP, ip, port) {
     if (!isUDP && ip == '10.0.0.1' && port == 8080) {
