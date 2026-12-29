@@ -67,14 +67,14 @@ Routes can also be changed at runtime:
 curl -X POST "http://127.0.0.1:8889/add?vip=192.168.0.2&ip=127.0.0.1&port=30001"
 ```
 
-Runtime routes are kept in memory and are lost when the proxy restarts. On Plextoria, [minetest-orchestrator](https://github.com/Gameclusters/minetest-orchestrator) registers and removes them.
+Runtime routes are kept in memory and are lost when the proxy restarts. On Plextoria, [minetest-orchestrator](https://github.com/CarbonDiox/minetest-orchestrator) registers and removes them.
 
 ## Related repos
 
-- [plextoria](https://github.com/Gameclusters/plextoria): website and API
-- [minetest-orchestrator](https://github.com/Gameclusters/minetest-orchestrator): starts and stops game servers
-- [minetest-wasm-build](https://github.com/Gameclusters/minetest-wasm-build): browser launcher
-- [plextoria-core](https://github.com/Gameclusters/plextoria-core): Lua mod loaded in every world
+- [plextoria](https://github.com/CarbonDiox/plextoria): website and API
+- [minetest-orchestrator](https://github.com/CarbonDiox/minetest-orchestrator): starts and stops game servers
+- [minetest-wasm-build](https://github.com/CarbonDiox/minetest-wasm-build): browser launcher
+- [plextoria-core](https://github.com/CarbonDiox/plextoria-core): Lua mod loaded in every world
 
 ## License
 
